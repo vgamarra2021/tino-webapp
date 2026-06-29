@@ -1,0 +1,27 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img "Tino" [ref=e7]
+      - button "Saltar" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - generic [ref=e72]:
+        - img [ref=e73]:
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - generic [ref=e79]: PLAZA VEA
+              - generic [ref=e80]: S/ 27.90
+              - generic [ref=e81]: ↓ 8% vs semana pasada
+            - generic [ref=e83]:
+              - generic [ref=e85]: TOTTUS
+              - generic [ref=e86]: S/ 28.40
+              - generic [ref=e87]: → estable
+            - generic [ref=e88]:
+              - generic [ref=e90]: MASS
+              - generic [ref=e91]: S/ 26.50
+              - generic [ref=e92]: ↓ mejor precio
+        - generic [ref=e93]: Solo si tú quieres
+        - heading "Comparo 24 tiendas en tiempo real" [level=1] [ref=e94]
+        - paragraph [ref=e95]: Plaza Vea, Tottus, Falabella, Ripley, Mercado Libre, InkaFarma, MiFarma, Rappi y más. Yo te aviso quién tiene el mejor precio hoy.
+      - button "Continuar" [active] [ref=e51] [cursor=pointer]:
+        - text: Continuar
+        - img [ref=e52]

@@ -1,0 +1,14 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img "Tino" [ref=e7]
+      - button "Saltar" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - generic [ref=e54]:
+        - img [ref=e55]
+        - generic [ref=e69]: Tu información, tus reglas
+        - heading "Tus datos son tuyos" [level=1] [ref=e70]
+        - paragraph [ref=e71]: No vendo ni comparto tus datos. Tú decides qué compartes y cuándo. Cumplo la Ley 29733 de Perú.
+      - button "Continuar" [active] [ref=e51] [cursor=pointer]:
+        - text: Continuar
+        - img [ref=e52]
