@@ -1,0 +1,257 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e58]:
+        - img "Tino" [ref=e59]
+        - generic [ref=e64]: Tino
+      - button "Cambiar a modo oscuro" [active] [ref=e318] [cursor=pointer]:
+        - img [ref=e319]
+      - button "Ver alertas" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+        - generic [ref=e19]: "2"
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic "Carla M." [ref=e68]: CM
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Buenos días,
+            - heading "Carla M. 👋" [level=2] [ref=e71]
+          - generic [ref=e72]: Nivel ahorrador
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: Has ahorrado este mes
+            - generic [ref=e80]:
+              - img [ref=e81]
+              - text: +12% vs mayo
+          - generic [ref=e83]:
+            - generic [ref=e84]: S/
+            - generic [ref=e85]: "387.20"
+          - paragraph [ref=e86]:
+            - text: En
+            - strong [ref=e87]: 47 decisiones
+            - text: · Tino verificó
+            - strong [ref=e88]: 312 ofertas
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - text: Faltan
+              - strong [ref=e92]: S/200
+              - text: para
+              - strong [ref=e93]: Tino Pro
+            - generic [ref=e94]: 64%
+      - button "Busca un producto, Tino lo compara... ⌘K" [ref=e98] [cursor=pointer]:
+        - img [ref=e99]
+        - generic [ref=e102]: Busca un producto, Tino lo compara...
+        - generic [ref=e103]: ⌘K
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - heading "Explora por categoría" [level=3] [ref=e106]
+          - button "Ver todas" [ref=e107] [cursor=pointer]
+        - generic [ref=e108]:
+          - button "🛒 Supermercado Canasta, ofertas y delivery" [ref=e109] [cursor=pointer]:
+            - generic [ref=e110]: 🛒
+            - generic [ref=e111]:
+              - paragraph [ref=e112]: Supermercado
+              - paragraph [ref=e113]: Canasta, ofertas y delivery
+          - button "💊 Farmacia Salud, urgencia y reposición" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: 💊
+            - generic [ref=e116]:
+              - paragraph [ref=e117]: Farmacia
+              - paragraph [ref=e118]: Salud, urgencia y reposición
+          - button "📱 Tecnología Gadgets, celulares y audio" [ref=e119] [cursor=pointer]:
+            - generic [ref=e120]: 📱
+            - generic [ref=e121]:
+              - paragraph [ref=e122]: Tecnología
+              - paragraph [ref=e123]: Gadgets, celulares y audio
+          - button "🔌 Electro Línea blanca y eficiencia" [ref=e124] [cursor=pointer]:
+            - generic [ref=e125]: 🔌
+            - generic [ref=e126]:
+              - paragraph [ref=e127]: Electro
+              - paragraph [ref=e128]: Línea blanca y eficiencia
+          - button "🛋️ Hogar Cocina, textil y orden" [ref=e129] [cursor=pointer]:
+            - generic [ref=e130]: 🛋️
+            - generic [ref=e131]:
+              - paragraph [ref=e132]: Hogar
+              - paragraph [ref=e133]: Cocina, textil y orden
+          - button "👟 Moda Calzado, ropa y accesorios" [ref=e134] [cursor=pointer]:
+            - generic [ref=e135]: 👟
+            - generic [ref=e136]:
+              - paragraph [ref=e137]: Moda
+              - paragraph [ref=e138]: Calzado, ropa y accesorios
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - heading "Tino te sugiere" [level=3] [ref=e142]
+            - generic [ref=e143]: IA
+          - button "Hablar con Tino" [ref=e145] [cursor=pointer]
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - generic [ref=e149]: ⏳
+              - generic [ref=e150]:
+                - generic [ref=e151]:
+                  - generic [ref=e152]: Esperar
+                  - generic [ref=e153]: 84% confianza
+                - heading "Espera 17 días para comprar el iPhone 15" [level=4] [ref=e154]
+                - paragraph [ref=e155]: Cyber Wow (15 jul) históricamente baja este modelo entre 8-12%. Podrías ahorrar S/380 vs el precio actual.
+            - generic [ref=e156]:
+              - generic [ref=e157]: Podrías ahorrar
+              - generic [ref=e158]: S/380.00
+            - button "Ver producto →" [ref=e159] [cursor=pointer]
+          - generic [ref=e160]:
+            - generic [ref=e161]:
+              - generic [ref=e162]: ⏳
+              - generic [ref=e163]:
+                - generic [ref=e164]:
+                  - generic [ref=e165]: Esperar
+                  - generic [ref=e166]: 76% confianza
+                - heading "Fideos Don Vittorio bajará pronto" [level=4] [ref=e167]
+                - paragraph [ref=e168]: Tottus activa Cyber Oferta el 1 de julio. Tu presupuesto de S/4.50/lleva 5 días, aguanta 3 más.
+            - generic [ref=e169]:
+              - generic [ref=e170]: Podrías ahorrar
+              - generic [ref=e171]: S/0.71
+            - button "Ver producto →" [ref=e172] [cursor=pointer]
+          - generic [ref=e173]:
+            - generic [ref=e174]:
+              - generic [ref=e175]: ✅
+              - generic [ref=e176]:
+                - generic [ref=e177]:
+                  - generic [ref=e178]: Comprar
+                  - generic [ref=e179]: 88% confianza
+                - heading "Compra Panadol ahora" [level=4] [ref=e180]
+                - paragraph [ref=e181]: MiFarma tiene el mejor precio del último mes (S/18.50). No hay campaña cercana y el stock es estable.
+            - button "Ver producto →" [ref=e182] [cursor=pointer]
+      - generic [ref=e183]:
+        - generic [ref=e184]:
+          - heading "Para ti ahora" [level=3] [ref=e185]
+          - button "Ver todas" [ref=e186] [cursor=pointer]
+        - generic [ref=e187]:
+          - button "📉 Bajó de precio · hoy iPhone 15 bajó 6% en Mercado Libre Pasó de S/3,999 a S/3,799. Stock estable en vendedor Apple Premium. Ver oferta →" [ref=e188] [cursor=pointer]:
+            - generic [ref=e189]: 📉
+            - generic [ref=e190]:
+              - generic [ref=e191]:
+                - generic [ref=e192]: Bajó de precio
+                - generic [ref=e193]: · hoy
+              - heading "iPhone 15 bajó 6% en Mercado Libre" [level=4] [ref=e195]
+              - paragraph [ref=e196]: Pasó de S/3,999 a S/3,799. Stock estable en vendedor Apple Premium.
+              - generic [ref=e197]: Ver oferta →
+          - 'button "⚠️ Oferta inflada · hoy ⚠️ Oferta inflada detectada Xiaomi Redmi Note 13: Falabella subió el precio base antes de aplicar el \"S/300 de descuento\". Mercado Libre está S/220 más barato sin truco. Ver análisis →" [ref=e198] [cursor=pointer]':
+            - generic [ref=e199]: ⚠️
+            - generic [ref=e200]:
+              - generic [ref=e201]:
+                - generic [ref=e202]: Oferta inflada
+                - generic [ref=e203]: · hoy
+              - heading "⚠️ Oferta inflada detectada" [level=4] [ref=e205]
+              - paragraph [ref=e206]: "Xiaomi Redmi Note 13: Falabella subió el precio base antes de aplicar el \"S/300 de descuento\". Mercado Libre está S/220 más barato sin truco."
+              - generic [ref=e207]: Ver análisis →
+      - generic [ref=e208]:
+        - generic [ref=e209]:
+          - heading "Sigues a estos productos" [level=3] [ref=e210]
+          - button "Tu lista" [ref=e211] [cursor=pointer]
+        - generic [ref=e212]:
+          - button "iPhone 15 128GB iPhone 15 128GB Apple · 128 GB · Negro Esperar S/ 3,704.03 en MeLi · +3d Histórico de precios S/94.97 vs máx Verificado ·96%" [ref=e213] [cursor=pointer]:
+            - generic "iPhone 15 128GB" [ref=e214]:
+              - generic [ref=e215]: 📱
+            - generic [ref=e216]:
+              - generic [ref=e217]:
+                - generic [ref=e218]:
+                  - heading "iPhone 15 128GB" [level=3] [ref=e219]
+                  - paragraph [ref=e220]: Apple · 128 GB · Negro
+                - generic [ref=e221]:
+                  - img [ref=e223]
+                  - generic [ref=e226]: Esperar
+              - generic [ref=e227]:
+                - generic [ref=e228]:
+                  - generic [ref=e229]:
+                    - generic [ref=e230]: S/
+                    - generic [ref=e231]: 3,704.03
+                  - paragraph [ref=e232]: en MeLi · +3d
+                - img "Histórico de precios" [ref=e234]
+              - generic [ref=e237]:
+                - generic [ref=e238]: S/94.97 vs máx
+                - generic [ref=e239]:
+                  - img [ref=e240]
+                  - generic [ref=e243]: Verificado
+                  - generic [ref=e244]: ·96%
+          - button "Arroz Extra Costeño Arroz Extra Costeño Costeño · Bolsa 5 kg Comprar S/ 27.77 en PV · +1d Histórico de precios S/0.21 vs máx Verificado ·96%" [ref=e245] [cursor=pointer]:
+            - generic "Arroz Extra Costeño" [ref=e246]:
+              - generic [ref=e247]: 🍚
+            - generic [ref=e248]:
+              - generic [ref=e249]:
+                - generic [ref=e250]:
+                  - heading "Arroz Extra Costeño" [level=3] [ref=e251]
+                  - paragraph [ref=e252]: Costeño · Bolsa 5 kg
+                - generic [ref=e253]:
+                  - img [ref=e255]
+                  - generic [ref=e257]: Comprar
+              - generic [ref=e258]:
+                - generic [ref=e259]:
+                  - generic [ref=e260]:
+                    - generic [ref=e261]: S/
+                    - generic [ref=e262]: "27.77"
+                  - paragraph [ref=e263]: en PV · +1d
+                - img "Histórico de precios" [ref=e265]
+              - generic [ref=e268]:
+                - generic [ref=e269]: S/0.21 vs máx
+                - generic [ref=e270]:
+                  - img [ref=e271]
+                  - generic [ref=e274]: Verificado
+                  - generic [ref=e275]: ·96%
+      - generic [ref=e276]:
+        - generic [ref=e277]:
+          - heading "Próximas campañas" [level=3] [ref=e278]
+          - button "Calendario" [ref=e279] [cursor=pointer]
+        - generic [ref=e280]:
+          - generic [ref=e281]:
+            - generic [ref=e282]:
+              - generic [ref=e283]: 🎯
+              - generic [ref=e284]:
+                - heading "Días Mass" [level=3] [ref=e286]
+                - paragraph [ref=e287]: MAS
+              - generic [ref=e288]:
+                - generic [ref=e289]: ~18%
+                - generic [ref=e290]: descuento estimado
+            - paragraph [ref=e291]: "Súper de descuentos en Mass. Tino recomienda: arroz, aceite y detergente."
+            - generic [ref=e292]:
+              - generic [ref=e293]: 29-jun. → 03-jul.
+              - generic [ref=e294]: Empieza en 2d
+          - generic [ref=e295]:
+            - generic [ref=e296]:
+              - generic [ref=e297]: 🎯
+              - generic [ref=e298]:
+                - heading "Cyber Oferta Tottus" [level=3] [ref=e300]
+                - paragraph [ref=e301]: TOT
+              - generic [ref=e302]:
+                - generic [ref=e303]: ~24%
+                - generic [ref=e304]: descuento estimado
+            - paragraph [ref=e305]: Históricamente 24% en súper. Tino verificó los 12 productos más vendidos.
+            - generic [ref=e306]:
+              - generic [ref=e307]: 30-jun. → 06-jul.
+              - generic [ref=e308]: Empieza en 3d
+      - generic [ref=e310]:
+        - img [ref=e312]
+        - generic [ref=e314]:
+          - paragraph [ref=e315]: Tino es 100% neutral
+          - paragraph [ref=e316]: No vendemos tus datos · Ganamos una comisión cuando compras, sin sesgar el ranking.
+        - button "Saber más" [ref=e317] [cursor=pointer]
+    - navigation "Navegación principal" [ref=e20]:
+      - list [ref=e21]:
+        - listitem [ref=e22]:
+          - button "Inicio" [ref=e23] [cursor=pointer]:
+            - img [ref=e25]
+            - generic [ref=e28]: Inicio
+        - listitem [ref=e29]:
+          - button "Comparar" [ref=e30] [cursor=pointer]:
+            - img [ref=e32]
+            - generic [ref=e35]: Comparar
+        - listitem [ref=e36]:
+          - button "Lista" [ref=e37] [cursor=pointer]:
+            - img [ref=e39]
+            - generic [ref=e44]: Lista
+        - listitem [ref=e45]:
+          - button "Ahorro" [ref=e46] [cursor=pointer]:
+            - img [ref=e48]
+            - generic [ref=e50]: Ahorro
+        - listitem [ref=e51]:
+          - button "Yo" [ref=e52] [cursor=pointer]:
+            - img [ref=e54]
+            - generic [ref=e57]: Yo

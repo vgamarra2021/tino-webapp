@@ -1,0 +1,94 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - button "Volver" [ref=e7] [cursor=pointer]:
+        - img [ref=e8]
+      - heading "Cómo gana dinero Tino" [level=1] [ref=e10]
+      - button "Cambiar a modo oscuro" [ref=e11] [cursor=pointer]:
+        - img [ref=e12]
+      - button "Ver alertas" [ref=e14] [cursor=pointer]:
+        - img [ref=e15]
+        - generic [ref=e18]: "2"
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: 🤝
+        - heading "Cómo gana dinero Tino" [level=2] [ref=e22]
+        - paragraph [ref=e23]: La honestidad sobre el modelo de negocio es parte central de por qué confías en nosotros. Aquí está todo, sin letra chica.
+      - generic [ref=e26]:
+        - generic [ref=e27]: 🛡️
+        - generic [ref=e28]:
+          - paragraph [ref=e29]: Nuestro compromiso
+          - paragraph [ref=e30]:
+            - strong [ref=e31]: Nunca cobramos a las tiendas por aparecer arriba.
+            - text: El orden de las comparaciones lo decide nuestro algoritmo de mejor precio real, no el que más paga.
+      - generic [ref=e32]:
+        - heading "De dónde viene el dinero" [level=3] [ref=e33]
+        - generic [ref=e34]:
+          - generic [ref=e36]:
+            - generic [ref=e37]: 💸
+            - generic [ref=e38]:
+              - paragraph [ref=e39]: Comisión por compra (modelo principal)
+              - paragraph [ref=e40]:
+                - text: Cuando compras en una tienda a través de Tino, esa tienda nos paga una pequeña comisión (~3-5%).
+                - strong [ref=e41]: Tú pagas lo mismo
+                - text: que si fueras directo. La comisión no afecta el orden en que te mostramos los productos.
+          - generic [ref=e43]:
+            - generic [ref=e44]: ✨
+            - generic [ref=e45]:
+              - paragraph [ref=e46]: Tino Premium (próximamente)
+              - paragraph [ref=e47]:
+                - text: Funciones avanzadas (predicción de precios, asistente ilimitado, modo revendedor) por
+                - strong [ref=e48]: S/12 al mes
+                - text: o S/99 al año. Sin anuncios, sin trampas.
+          - generic [ref=e50]:
+            - generic [ref=e51]: 📊
+            - generic [ref=e52]:
+              - paragraph [ref=e53]: Insights agregados a marcas (V2)
+              - paragraph [ref=e54]:
+                - text: Cuando esté disponible, venderemos a las marcas
+                - strong [ref=e55]: estadísticas agregadas y anónimas
+                - text: sobre tendencias de precio y demanda. Nunca datos personales tuyos.
+      - generic [ref=e56]:
+        - heading "Lo que NUNCA hacemos" [level=3] [ref=e57]
+        - list [ref=e59]:
+          - listitem [ref=e60]:
+            - generic [ref=e61]: ✕
+            - generic [ref=e62]: Vender tus datos personales a terceros
+          - listitem [ref=e63]:
+            - generic [ref=e64]: ✕
+            - generic [ref=e65]: Cobrar a las tiendas por aparecer en los primeros resultados
+          - listitem [ref=e66]:
+            - generic [ref=e67]: ✕
+            - generic [ref=e68]: Mostrarte "ofertas" infladas o crear urgencia falsa
+          - listitem [ref=e69]:
+            - generic [ref=e70]: ✕
+            - generic [ref=e71]: Compartir información financiera sin tu consentimiento
+      - generic [ref=e73]:
+        - paragraph [ref=e74]: ¿Más preguntas?
+        - paragraph [ref=e75]:
+          - text: Escríbenos a
+          - link "hola@tino.pe" [ref=e76] [cursor=pointer]:
+            - /url: mailto:hola@tino.pe
+        - button "Revisar mis permisos" [ref=e77] [cursor=pointer]
+    - navigation "Navegación principal" [ref=e78]:
+      - list [ref=e79]:
+        - listitem [ref=e80]:
+          - button "Inicio" [ref=e81] [cursor=pointer]:
+            - img [ref=e83]
+            - generic [ref=e86]: Inicio
+        - listitem [ref=e87]:
+          - button "Comparar" [ref=e88] [cursor=pointer]:
+            - img [ref=e90]
+            - generic [ref=e93]: Comparar
+        - listitem [ref=e94]:
+          - button "Lista" [ref=e95] [cursor=pointer]:
+            - img [ref=e97]
+            - generic [ref=e102]: Lista
+        - listitem [ref=e103]:
+          - button "Ahorro" [ref=e104] [cursor=pointer]:
+            - img [ref=e106]
+            - generic [ref=e108]: Ahorro
+        - listitem [ref=e109]:
+          - button "Yo" [ref=e110] [cursor=pointer]:
+            - img [ref=e112]
+            - generic [ref=e115]: Yo

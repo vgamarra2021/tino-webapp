@@ -1,0 +1,378 @@
+@import "tailwindcss";
+
+/* =============================================================
+   TINO · Design System
+   "Compra con tino" — tu aliado neutral con IA
+   =============================================================
+   Aesthetic direction:
+   - Refined, editorial, trustworthy with Peruvian warmth
+   - Deep blue (#15306b) as primary (trust, depth, money)
+   - Vivid orange (#fc611d) as accent (savings, energy, action)
+   - Soft cream surfaces; deep charcoal for night
+   - Generous typography, soft shadows, grain textures
+   ============================================================= */
+
+@theme {
+  /* ── Brand palette · Tino blue ─────────────────────────── */
+  --color-tino-50:  #EEF2F8;
+  --color-tino-100: #D7DFF0;
+  --color-tino-200: #B0BFE0;
+  --color-tino-300: #8299CC;
+  --color-tino-400: #5576B8;
+  --color-tino-500: #2E549E;
+  --color-tino-600: #234680;
+  --color-tino-700: #15306b;
+  --color-tino-800: #102456;
+  --color-tino-900: #0A1838;
+  --color-tino-950: #050D1C;
+
+  /* ── "Sole" warm accent (savings, sun, action) ─────────── */
+  --color-sole-50:  #FFF4EC;
+  --color-sole-100: #FFE2C9;
+  --color-sole-200: #FFC393;
+  --color-sole-300: #FFA15B;
+  --color-sole-400: #FD8843;
+  --color-sole-500: #fc611d;
+  --color-sole-600: #D64315;
+  --color-sole-700: #A83411;
+  --color-sole-800: #7A260D;
+  --color-sole-900: #4D1808;
+
+  /* ── Neutrals (warm cream to charcoal) ────────────────── */
+  --color-cream-50:  #FBF8F2;
+  --color-cream-100: #F6F1E6;
+  --color-cream-200: #ECE3D0;
+  --color-cream-300: #DDD0B6;
+  --color-cream-400: #C3B393;
+  --color-cream-500: #A89777;
+  --color-cream-600: #857659;
+  --color-cream-700: #5F5340;
+  --color-cream-800: #3D352A;
+  --color-cream-900: #1F1B15;
+  --color-cream-950: #0F0D0A;
+
+  /* ── Semantic ─────────────────────────────────────────── */
+  --color-semantic-positive: #16A34A;
+  --color-semantic-positive-soft: #DCFCE7;
+  --color-semantic-warning: #F59E0B;
+  --color-semantic-warning-soft: #FEF3C7;
+  --color-semantic-negative: #DC2626;
+  --color-semantic-negative-soft: #FEE2E2;
+  --color-semantic-info: #2563EB;
+  --color-semantic-info-soft: #DBEAFE;
+
+  /* ── Surfaces (light mode) ────────────────────────────── */
+  --color-surface:        #FBF8F2;
+  --color-surface-sunk:   #F2ECDD;
+  --color-surface-card:   #FFFFFF;
+  --color-surface-invert: #15306b;
+  --color-border-soft:    #ECE3D0;
+  --color-border-strong:  #DDD0B6;
+  --color-text-primary:   #0A1838;
+  --color-text-secondary: #5F5340;
+  --color-text-muted:     #857659;
+  --color-text-invert:    #FBF8F2;
+
+  /* ── Fonts ────────────────────────────────────────────── */
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  /* ── Radii (Tino is warm, not sharp) ──────────────────── */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-2xl: 36px;
+  --radius-3xl: 48px;
+  --radius-blob: 64% 36% 56% 44% / 50% 60% 40% 50%;
+
+  /* ── Shadows (warm, layered) ──────────────────────────── */
+  --shadow-xs: 0 1px 1px rgba(10, 24, 56, 0.04);
+  --shadow-sm: 0 1px 2px rgba(10, 24, 56, 0.06), 0 2px 6px rgba(10, 24, 56, 0.04);
+  --shadow-md: 0 2px 4px rgba(10, 24, 56, 0.06), 0 6px 16px rgba(10, 24, 56, 0.08);
+  --shadow-lg: 0 4px 8px rgba(10, 24, 56, 0.08), 0 16px 32px rgba(10, 24, 56, 0.10);
+  --shadow-xl: 0 8px 16px rgba(10, 24, 56, 0.10), 0 24px 48px rgba(10, 24, 56, 0.12);
+  --shadow-glow-sole: 0 8px 24px rgba(252, 97, 29, 0.32);
+  --shadow-glow-tino: 0 8px 24px rgba(21, 48, 107, 0.30);
+
+  /* ── Animation tokens ─────────────────────────────────── */
+  --ease-tino: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* =============================================================
+   Dark mode (auto via prefers-color-scheme + manual toggle)
+   ============================================================= */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --color-surface:        #0A1226;
+    --color-surface-sunk:   #0E182F;
+    --color-surface-card:   #122140;
+    --color-surface-invert: #F6F1E6;
+    --color-border-soft:    #1B2952;
+    --color-border-strong:  #243461;
+    --color-text-primary:   #F6F1E6;
+    --color-text-secondary: #C3B393;
+    --color-text-muted:     #857659;
+    --color-text-invert:    #0A1226;
+  }
+}
+
+:root.dark {
+  --color-surface:        #0A1226;
+  --color-surface-sunk:   #0E182F;
+  --color-surface-card:   #122140;
+  --color-surface-invert: #F6F1E6;
+  --color-border-soft:    #1B2952;
+  --color-border-strong:  #243461;
+  --color-text-primary:   #F6F1E6;
+  --color-text-secondary: #C3B393;
+  --color-text-muted:     #857659;
+  --color-text-invert:    #0A1226;
+}
+
+/* =============================================================
+   Base layer
+   ============================================================= */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-surface);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+    overscroll-behavior-y: none;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin: 0;
+    color: var(--color-text-primary);
+  }
+
+  p { margin: 0; }
+
+  button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+    padding: 0;
+    color: inherit;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+
+  input, textarea, select {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+  }
+
+  /* Better focus rings */
+  :focus-visible {
+    outline: 2px solid var(--color-tino-500);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: var(--color-sole-200);
+    color: var(--color-tino-800);
+  }
+
+  /* Safe area helpers */
+  .pt-safe { padding-top: env(safe-area-inset-top); }
+  .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+
+  /* Visually hidden but accessible */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+}
+
+/* =============================================================
+   Components layer
+   ============================================================= */
+@layer components {
+  /* Container for the mobile-first frame */
+  .tino-frame {
+    @apply mx-auto w-full max-w-[440px] min-h-screen relative;
+    background-color: var(--color-surface);
+    box-shadow: 0 0 0 1px var(--color-border-soft);
+  }
+
+  @media (min-width: 768px) {
+    .tino-frame {
+      box-shadow: 0 24px 64px -16px rgba(10, 24, 56, 0.20), 0 0 0 1px var(--color-border-soft);
+      border-radius: 36px;
+      margin-top: 24px;
+      margin-bottom: 24px;
+      min-height: calc(100vh - 48px);
+      overflow: hidden;
+    }
+  }
+
+  /* Reusable card */
+  .tino-card {
+    background-color: var(--color-surface-card);
+    border: 1px solid var(--color-border-soft);
+    border-radius: var(--radius-2xl);
+  }
+
+  .tino-card-sunk {
+    background-color: var(--color-surface-sunk);
+    border-radius: var(--radius-2xl);
+  }
+
+  /* Pill/chip */
+  .tino-chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium;
+    background-color: var(--color-surface-sunk);
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-border-soft);
+  }
+
+  /* Decorative grain */
+  .tino-grain {
+    position: relative;
+    isolation: isolate;
+  }
+  .tino-grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.4;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.45'/></svg>");
+  }
+
+  /* Scrollbar polish */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border-strong);
+    border-radius: 9999px;
+  }
+}
+
+/* =============================================================
+   Utilities
+   ============================================================= */
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty  { text-wrap: pretty; }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+
+  .bg-noise {
+    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/></svg>");
+  }
+
+  /* Animated gradient text */
+  .text-gradient-sole {
+    background: linear-gradient(120deg, var(--color-sole-500), var(--color-sole-400) 50%, var(--color-sole-600));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Stagger animation utility */
+  .tino-stagger > * {
+    animation: tino-rise 600ms var(--ease-tino) backwards;
+  }
+  .tino-stagger > *:nth-child(1) { animation-delay: 60ms; }
+  .tino-stagger > *:nth-child(2) { animation-delay: 120ms; }
+  .tino-stagger > *:nth-child(3) { animation-delay: 180ms; }
+  .tino-stagger > *:nth-child(4) { animation-delay: 240ms; }
+  .tino-stagger > *:nth-child(5) { animation-delay: 300ms; }
+  .tino-stagger > *:nth-child(6) { animation-delay: 360ms; }
+  .tino-stagger > *:nth-child(7) { animation-delay: 420ms; }
+  .tino-stagger > *:nth-child(8) { animation-delay: 480ms; }
+  .tino-stagger > *:nth-child(9) { animation-delay: 540ms; }
+  .tino-stagger > *:nth-child(10) { animation-delay: 600ms; }
+}
+
+@keyframes tino-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tino-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes tino-pulse-soft {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.85; transform: scale(1.04); }
+}
+
+@keyframes tino-shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes tino-bounce-in {
+  0%   { transform: scale(0.6); opacity: 0; }
+  60%  { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

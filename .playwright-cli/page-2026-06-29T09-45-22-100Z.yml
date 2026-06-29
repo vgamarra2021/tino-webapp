@@ -1,0 +1,155 @@
+- generic [ref=e1]:
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e6]:
+        - button "Volver" [ref=e7] [cursor=pointer]:
+          - img [ref=e8]
+        - heading "Detalle del producto" [level=1] [ref=e57]
+        - button "Cambiar a modo oscuro" [ref=e11] [cursor=pointer]:
+          - img [ref=e12]
+        - button "Ver alertas" [ref=e14] [cursor=pointer]:
+          - img [ref=e15]
+          - generic [ref=e18]: "2"
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - generic "Leche Gloria UHT Azul" [ref=e61]:
+              - generic [ref=e62]: 🥛
+            - generic [ref=e63]:
+              - generic [ref=e64]: 🛒 Supermercado
+              - heading "Leche Gloria UHT Azul" [level=1] [ref=e65]
+              - paragraph [ref=e66]: Gloria · Caja 1 L
+          - paragraph [ref=e67]: Leche UHT entera, larga duración, sabor clásico del Perú.
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - img [ref=e75]
+              - generic [ref=e77]: Recomendación Tino
+            - generic [ref=e78]:
+              - img [ref=e80]
+              - generic [ref=e82]: Comprar ahora
+              - generic [ref=e83]: ·88%
+          - paragraph [ref=e84]: Mass mantiene S/6.40 desde hace 12 días. Sin señales de subida próxima.
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - paragraph [ref=e89]: Mejor precio hoy
+              - generic [ref=e90]:
+                - generic [ref=e91]: S/
+                - generic [ref=e92]: "6.88"
+              - paragraph [ref=e93]: en Plaza Vea +S/0.00 envío
+            - img "Histórico de precios" [ref=e94]
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - paragraph [ref=e160]: Mín. 60d
+              - paragraph [ref=e161]: S/6.80
+            - generic [ref=e162]:
+              - paragraph [ref=e163]: Promedio
+              - paragraph [ref=e164]: S/6.90
+            - generic [ref=e165]:
+              - paragraph [ref=e166]: Máx. 60d
+              - paragraph [ref=e167]: S/7.00
+        - generic [ref=e168]:
+          - generic [ref=e169]:
+            - heading "5 tiendas lo venden" [level=3] [ref=e170]
+            - button "Ver todas" [ref=e171] [cursor=pointer]
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - generic [ref=e174]:
+                - generic "Plaza Vea" [ref=e175]: PV
+                - generic [ref=e176]:
+                  - generic [ref=e177]:
+                    - paragraph [ref=e178]: Plaza Vea
+                    - generic [ref=e179]: ✨ Mejor
+                  - paragraph [ref=e180]: +1d · Stock disponible · Yape
+                - generic [ref=e181]:
+                  - generic [ref=e182]:
+                    - generic [ref=e183]: S/
+                    - generic [ref=e184]: "6.88"
+                  - paragraph [ref=e185]: +S/0.00 envío
+              - generic [ref=e186]:
+                - button "Comprar en PV" [ref=e187] [cursor=pointer]:
+                  - img [ref=e188]
+                  - text: Comprar en PV
+                - button "Seguir precio" [ref=e190] [cursor=pointer]:
+                  - img [ref=e191]
+            - generic [ref=e193]:
+              - generic [ref=e194]:
+                - generic "Mass" [ref=e195]: MA
+                - generic [ref=e196]:
+                  - paragraph [ref=e198]: Mass
+                  - paragraph [ref=e199]: +2d · Últimas unidades · Yape
+                - generic [ref=e200]:
+                  - generic [ref=e201]:
+                    - generic [ref=e202]: S/
+                    - generic [ref=e203]: "6.76"
+                  - paragraph [ref=e204]: +S/6.90 envío
+              - generic [ref=e205]:
+                - button "Comprar en MAS" [active] [ref=e206] [cursor=pointer]:
+                  - img [ref=e207]
+                  - text: Comprar en MAS
+                - button "Seguir precio" [ref=e209] [cursor=pointer]:
+                  - img [ref=e210]
+            - generic [ref=e212]:
+              - generic [ref=e213]:
+                - generic "Tottus" [ref=e214]: TO
+                - generic [ref=e215]:
+                  - paragraph [ref=e217]: Tottus
+                  - paragraph [ref=e218]: +1d · Stock disponible · Yape
+                - generic [ref=e219]:
+                  - generic [ref=e220]:
+                    - generic [ref=e221]: S/
+                    - generic [ref=e222]: "6.89"
+                  - paragraph [ref=e223]: +S/6.90 envío
+              - generic [ref=e224]:
+                - button "Comprar en TOT" [ref=e225] [cursor=pointer]:
+                  - img [ref=e226]
+                  - text: Comprar en TOT
+                - button "Seguir precio" [ref=e228] [cursor=pointer]:
+                  - img [ref=e229]
+        - generic [ref=e232]:
+          - img [ref=e234]
+          - generic [ref=e237]:
+            - paragraph [ref=e238]: ¿Por qué Tino te recomienda esto?
+            - paragraph [ref=e239]:
+              - text: Tino analiza 60 días de precios en 5 tiendas, detecta ofertas infladas, y pondera tu presupuesto.
+              - strong [ref=e240]: No recibe comisión de las tiendas por ordenarte los resultados
+              - text: .
+      - navigation "Navegación principal" [ref=e19]:
+        - list [ref=e20]:
+          - listitem [ref=e21]:
+            - button "Inicio" [ref=e22] [cursor=pointer]:
+              - img [ref=e24]
+              - generic [ref=e27]: Inicio
+          - listitem [ref=e28]:
+            - button "Comparar" [ref=e29] [cursor=pointer]:
+              - img [ref=e31]
+              - generic [ref=e34]: Comparar
+          - listitem [ref=e35]:
+            - button "Lista" [ref=e36] [cursor=pointer]:
+              - img [ref=e38]
+              - generic [ref=e43]: Lista
+          - listitem [ref=e44]:
+            - button "Ahorro" [ref=e45] [cursor=pointer]:
+              - img [ref=e47]
+              - generic [ref=e49]: Ahorro
+          - listitem [ref=e50]:
+            - button "Yo" [ref=e51] [cursor=pointer]:
+              - img [ref=e53]
+              - generic [ref=e56]: Yo
+  - dialog [ref=e277]:
+    - button "¡Buena compra!" [ref=e278] [cursor=pointer]
+    - generic [ref=e279]:
+      - banner [ref=e280]:
+        - heading "¡Buena compra!" [level=2] [ref=e281]
+        - button "Cerrar" [ref=e282] [cursor=pointer]:
+          - img [ref=e283]
+      - generic [ref=e286]:
+        - generic [ref=e287]: ✓
+        - heading "¡Ahorraste!" [level=3] [ref=e288]
+        - paragraph [ref=e289]: S/0.14
+        - paragraph [ref=e290]: vs precio promedio de los últimos 60 días en otras tiendas.
+        - paragraph [ref=e291]: Tino te redirigió a Mass para que concretes la compra de forma segura.
+        - generic [ref=e292]:
+          - button "Ver mi ahorro" [ref=e293] [cursor=pointer]
+          - button "Seguir comprando" [ref=e294] [cursor=pointer]

@@ -1,0 +1,33 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - button "Volver" [ref=e7] [cursor=pointer]:
+        - img [ref=e8]
+      - heading "Tino" [level=1] [ref=e10]
+      - button "Cambiar a modo claro" [ref=e11] [cursor=pointer]:
+        - img [ref=e12]
+      - button "Ver alertas" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+        - generic [ref=e19]: "2"
+    - navigation "Navegación principal" [ref=e20]:
+      - list [ref=e21]:
+        - listitem [ref=e22]:
+          - button "Inicio" [ref=e23] [cursor=pointer]:
+            - img [ref=e25]
+            - generic [ref=e28]: Inicio
+        - listitem [ref=e29]:
+          - button "Comparar" [ref=e30] [cursor=pointer]:
+            - img [ref=e32]
+            - generic [ref=e35]: Comparar
+        - listitem [ref=e36]:
+          - button "Lista" [ref=e37] [cursor=pointer]:
+            - img [ref=e39]
+            - generic [ref=e44]: Lista
+        - listitem [ref=e45]:
+          - button "Ahorro" [ref=e46] [cursor=pointer]:
+            - img [ref=e48]
+            - generic [ref=e50]: Ahorro
+        - listitem [ref=e51]:
+          - button "Yo" [ref=e52] [cursor=pointer]:
+            - img [ref=e54]
+            - generic [ref=e57]: Yo

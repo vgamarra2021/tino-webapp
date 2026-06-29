@@ -1,0 +1,116 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - button "Volver" [ref=e7] [cursor=pointer]:
+        - img [ref=e8]
+      - heading "¿Pagué bien?" [level=1] [ref=e57]
+      - button "Cambiar a modo oscuro" [ref=e11] [cursor=pointer]:
+        - img [ref=e12]
+      - button "Ver alertas" [ref=e14] [cursor=pointer]:
+        - img [ref=e15]
+        - generic [ref=e18]: "2"
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - heading "¿Pagué bien?" [level=2] [ref=e60]
+        - paragraph [ref=e61]: Tino revisa tu compra contra el histórico de 60 días.
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic "Tottus" [ref=e65]: TO
+          - generic [ref=e66]:
+            - heading "Arroz Extra Costeño" [level=3] [ref=e67]
+            - paragraph [ref=e68]: Tottus · hace 3d · 1 Bolsa 5 kg
+            - generic [ref=e69]:
+              - generic [ref=e70]: S/
+              - generic [ref=e71]: "27.90"
+        - generic [ref=e117]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: 🎉
+            - generic [ref=e121]:
+              - paragraph [ref=e122]: ¡Compraste bien!
+              - paragraph [ref=e123]:
+                - text: Pagaste
+                - strong [ref=e124]: S/27.90
+                - text: ", cuando el precio promedio de los últimos 60 días era"
+                - strong [ref=e125]: S/52.40
+                - text: .
+              - paragraph [ref=e126]: Ahorraste S/24.50 vs el promedio · 47% menos
+          - generic [ref=e127]:
+            - paragraph [ref=e128]: Tino también verificó
+            - list [ref=e129]:
+              - listitem [ref=e130]:
+                - generic [ref=e131]: ✓
+                - text: La oferta NO era inflada
+              - listitem [ref=e132]:
+                - generic [ref=e133]: ✓
+                - text: Era el mejor precio entre 4 tiendas
+              - listitem [ref=e134]:
+                - generic [ref=e135]: ✓
+                - text: El stock era estable
+              - listitem [ref=e136]:
+                - generic [ref=e137]: ✓
+                - text: No estaba en campaña próxima
+      - generic [ref=e74]:
+        - heading "Otras compras recientes" [level=3] [ref=e75]
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic "MiFarma" [ref=e78]: MF
+            - generic [ref=e79]:
+              - paragraph [ref=e80]: Panadol Ultra
+              - paragraph [ref=e81]: 21-jun.
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - generic [ref=e84]: S/
+                - generic [ref=e85]: "18.50"
+              - generic [ref=e86]: ✓ Bien
+          - generic [ref=e87]:
+            - generic "Mercado Libre" [ref=e88]: ML
+            - generic [ref=e89]:
+              - paragraph [ref=e90]: JBL Tune 510BT
+              - paragraph [ref=e91]: 17-jun.
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - generic [ref=e94]: S/
+                - generic [ref=e95]: "189"
+              - generic [ref=e96]: ✓ Bien
+          - generic [ref=e97]:
+            - generic "Ripley" [ref=e98]: RP
+            - generic [ref=e99]:
+              - paragraph [ref=e100]: Pack 3 Polos Algodón
+              - paragraph [ref=e101]: 13-jun.
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - generic [ref=e104]: S/
+                - generic [ref=e105]: "89"
+              - generic [ref=e106]: ⚠️ Impulso
+          - generic [ref=e107]:
+            - generic "Plaza Vea Mayorista" [ref=e108]: P+
+            - generic [ref=e109]:
+              - paragraph [ref=e110]: Aceite Primor · Caja 12
+              - paragraph [ref=e111]: 09-jun.
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - generic [ref=e114]: S/
+                - generic [ref=e115]: "486"
+              - generic [ref=e116]: ✓ Bien
+    - navigation "Navegación principal" [ref=e19]:
+      - list [ref=e20]:
+        - listitem [ref=e21]:
+          - button "Inicio" [ref=e22] [cursor=pointer]:
+            - img [ref=e24]
+            - generic [ref=e27]: Inicio
+        - listitem [ref=e28]:
+          - button "Comparar" [ref=e29] [cursor=pointer]:
+            - img [ref=e31]
+            - generic [ref=e34]: Comparar
+        - listitem [ref=e35]:
+          - button "Lista" [ref=e36] [cursor=pointer]:
+            - img [ref=e38]
+            - generic [ref=e43]: Lista
+        - listitem [ref=e44]:
+          - button "Ahorro" [ref=e45] [cursor=pointer]:
+            - img [ref=e47]
+            - generic [ref=e49]: Ahorro
+        - listitem [ref=e50]:
+          - button "Yo" [ref=e51] [cursor=pointer]:
+            - img [ref=e53]
+            - generic [ref=e56]: Yo

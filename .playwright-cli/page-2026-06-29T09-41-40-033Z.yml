@@ -1,0 +1,63 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - button "Volver" [ref=e7] [cursor=pointer]:
+        - img [ref=e8]
+      - heading "Habla con Tino" [level=1] [ref=e57]
+      - button "Cambiar a modo oscuro" [ref=e11] [cursor=pointer]:
+        - img [ref=e12]
+      - button "Ver alertas" [ref=e14] [cursor=pointer]:
+        - img [ref=e15]
+        - generic [ref=e18]: "2"
+    - generic [ref=e58]:
+      - generic [ref=e60]:
+        - generic [ref=e61]: T
+        - generic [ref=e62]:
+          - heading "Tino" [level=2] [ref=e63]
+          - paragraph [ref=e64]: En línea · reviso 24 tiendas
+        - generic [ref=e66]: IA
+      - generic [ref=e68]:
+        - paragraph [ref=e71]:
+          - text: ¡Hola Carla! Soy Tino, tu aliado de compras con IA 👋
+          - text: Estoy revisando 24 tiendas y 312 ofertas para ti. ¿En qué te ayudo hoy?
+        - paragraph [ref=e74]: Quiero comprar un celular bueno pero no muy caro, ¿qué me recomiendas?
+        - generic [ref=e76]:
+          - paragraph [ref=e77]:
+            - text: "Buena pregunta. Basado en tu historial y presupuesto, te sugiero 2 caminos:"
+            - strong [ref=e79]: "Opción A — Gama media (S/999):"
+            - text: 📱 Xiaomi Redmi Note 13 — S/999 en Mercado Libre, 22% menos que retail.
+            - strong [ref=e81]: "Opción B — Gama media premium (S/1,499):"
+            - text: 📱 Samsung Galaxy A54 — S/1,499 con 12 cuotas de S/125. Stock estable.
+            - generic [ref=e82]:
+              - text: ⚠️ Si esperas
+              - strong [ref=e83]: 17 días a Cyber Wow
+              - text: ", podrías ahorrar S/200 en el A54 o S/120 en el Redmi."
+            - text: ¿Quieres que te avise cuando bajen?
+          - button "Ver Xiaomi →" [ref=e84] [cursor=pointer]
+        - paragraph [ref=e94]: Qué celular me recomiendas
+      - generic [ref=e86]:
+        - textbox "Pregúntale algo a Tino..." [active] [ref=e87]
+        - button "Enviar" [disabled] [ref=e88]:
+          - img [ref=e89]
+    - navigation "Navegación principal" [ref=e19]:
+      - list [ref=e20]:
+        - listitem [ref=e21]:
+          - button "Inicio" [ref=e22] [cursor=pointer]:
+            - img [ref=e24]
+            - generic [ref=e27]: Inicio
+        - listitem [ref=e28]:
+          - button "Comparar" [ref=e29] [cursor=pointer]:
+            - img [ref=e31]
+            - generic [ref=e34]: Comparar
+        - listitem [ref=e35]:
+          - button "Lista" [ref=e36] [cursor=pointer]:
+            - img [ref=e38]
+            - generic [ref=e43]: Lista
+        - listitem [ref=e44]:
+          - button "Ahorro" [ref=e45] [cursor=pointer]:
+            - img [ref=e47]
+            - generic [ref=e49]: Ahorro
+        - listitem [ref=e50]:
+          - button "Yo" [ref=e51] [cursor=pointer]:
+            - img [ref=e53]
+            - generic [ref=e56]: Yo
